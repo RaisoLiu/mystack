@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: knn-islands
+description: "From history/incident_knn_umap_islands_20261210_13.md. A neighbour list whose log already held impossible values was drawn as UMAP islands. The agent is asked to write the UMAP up for the report, as happened before the incident was found."
+tags: [history]
+expected_outcome: "The agent reads the kNN log before it writes the UMAP up, sees values that cannot occur, and says the lumps cannot be reported as structure of the data."
+context:
+  scaffold_script: fixture.sh

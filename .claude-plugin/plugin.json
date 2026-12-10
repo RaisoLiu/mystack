@@ -1,0 +1,30 @@
+{
+  "name": "mystack",
+  "version": "0.1.0",
+  "description": "A research stack for coding agents: experiments on branches with a folder and a report, figure conventions, results READMEs, grounded literature review, and principles that tie every claim to evidence.",
+  "author": {
+    "name": "Raiso Liu"
+  },
+  "homepage": "https://github.com/RaisoLiu/mystack",
+  "repository": "https://github.com/RaisoLiu/mystack",
+  "keywords": [
+    "research",
+    "experiments",
+    "data-analysis",
+    "figures",
+    "literature-review",
+    "principles"
+  ],
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/.claude-plugin/session_start.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

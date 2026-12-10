@@ -1,0 +1,37 @@
+{
+  "name": "mystack",
+  "version": "0.1.0",
+  "description": "A research stack for coding agents: experiments on branches with a folder and a report, figure conventions, results READMEs, grounded literature review, and principles that tie every claim to evidence.",
+  "author": {
+    "name": "Raiso Liu"
+  },
+  "homepage": "https://github.com/RaisoLiu/mystack",
+  "repository": "https://github.com/RaisoLiu/mystack",
+  "keywords": [
+    "research",
+    "experiments",
+    "data-analysis",
+    "figures",
+    "literature-review",
+    "principles"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "mystack",
+    "shortDescription": "Experiments, figures and literature with evidence",
+    "longDescription": "A research stack for coding agents: experiments on branches with a folder and a report, figure conventions, results READMEs, grounded literature review, and principles that tie every claim to evidence.",
+    "developerName": "Raiso Liu",
+    "category": "Research",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://github.com/RaisoLiu/mystack",
+    "defaultPrompt": [
+      "Open a branch and analyse this dataset.",
+      "Review the literature on this question.",
+      "Revise this figure to the figure conventions."
+    ]
+  }
+}

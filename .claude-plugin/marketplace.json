@@ -1,0 +1,16 @@
+{
+  "name": "mystack",
+  "owner": {
+    "name": "Raiso Liu"
+  },
+  "metadata": {
+    "description": "mystack, a research stack for coding agents."
+  },
+  "plugins": [
+    {
+      "name": "mystack",
+      "source": "./",
+      "description": "A research stack for coding agents: experiments on branches with a folder and a report, figure conventions, results READMEs, grounded literature review, and principles that tie every claim to evidence."
+    }
+  ]
+}
